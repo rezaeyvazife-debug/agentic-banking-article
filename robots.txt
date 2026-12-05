@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://rezaeyvazife-debug.github.io/agentic-banking-article/sitemap.xml
